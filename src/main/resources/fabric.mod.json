@@ -22,5 +22,8 @@
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "finite_structures": ">1.0.0"
   }
 }

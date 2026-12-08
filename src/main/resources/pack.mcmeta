@@ -2,11 +2,11 @@
   "pack": {
     "description": "The Seven Wonders of the Ancient World",
     "min_format": [
-      119,
+      129,
       0
     ],
     "max_format": [
-      121,
+      129,
       0
     ]
   }
